@@ -42,7 +42,6 @@
     -   En la interfaz principal, encontrarás un campo para ingresar los nombres de los participantes.
     -   Escribe el nombre de cada persona y haz clic en "Agregar".
     
-    ![Captura de pantalla de la sección para agregar participantes](link-a-tu-captura-de-pantalla-agregar-participantes.png)
     
 2.  **Realizar el Sorteo:**
     
